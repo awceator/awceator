@@ -24,7 +24,7 @@
 
 <br/>
 
-- 🎓 &nbsp; CS Graduate passionate about **Data Science & ML**
+- 🎓 &nbsp; B.TECH Graduate passionate about **Data Science & ML**
 - 📍 &nbsp; Based in **Nagpur, Maharashtra, India 🇮🇳**
 - 🔭 &nbsp; Currently building **end-to-end ML pipelines**
 - 🌱 &nbsp; Learning **Deep Learning & TensorFlow**
